@@ -1,0 +1,51 @@
+order_id,date,customer_id,customer_name,region,product,category,units,unit_price,revenue,discount,in_stock,sales_rep,return_flag
+1001,2024-01-05,C001,Alice Monroe,North,Widget A,Electronics,12,29.99,359.88,0.10,True,Sara Kim,False
+1002,2024-01-07,C002,Bob Tran,South,Gadget B,Electronics,5,79.99,399.95,0.00,True,James Lee,False
+1003,2024-01-09,C003,Carol Smith,East,Desk Lamp,Home,8,19.99,159.92,0.05,True,Sara Kim,False
+1004,2024-01-12,C004,David Park,West,Widget A,Electronics,,29.99,,0.10,False,Tom Reed,False
+1005,2024-02-03,C005,Eva Nguyen,North,Notebook,Stationery,50,3.49,174.50,0.00,True,Sara Kim,False
+1006,2024-02-14,C001,Alice Monroe,South,Desk Lamp,Home,3,19.99,59.97,0.15,True,James Lee,True
+1007,2024-02-20,C006,Frank Olsen,East,Gadget B,Electronics,7,79.99,559.93,0.05,False,Tom Reed,False
+1008,2024-03-01,C007,Grace Liu,West,Notebook,Stationery,,3.49,,0.00,True,Sara Kim,False
+1009,2024-03-15,C002,Bob Tran,North,Widget A,Electronics,10,29.99,299.90,0.10,True,James Lee,False
+1010,2024-03-22,C008,Henry Diaz,South,Headphones,Electronics,2,149.99,299.98,0.20,True,Tom Reed,False
+1011,2024-04-01,C003,Carol Smith,East,Widget A,Electronics,6,29.99,179.94,0.00,True,Sara Kim,False
+1012,2024-04-05,C009,Irene Cho,West,Desk Lamp,Home,4,19.99,79.96,0.05,True,James Lee,False
+1013,2024-04-10,C010,James Wu,North,Headphones,Electronics,1,149.99,149.99,0.00,False,Tom Reed,False
+1014,2024-04-18,C004,David Park,South,Notebook,Stationery,30,3.49,104.70,0.10,True,Sara Kim,False
+1015,2024-05-02,C005,Eva Nguyen,East,Gadget B,Electronics,4,79.99,319.96,0.00,True,James Lee,False
+1016,2024-05-09,C006,Frank Olsen,West,Widget A,Electronics,,29.99,,0.05,True,Tom Reed,False
+1017,2024-05-14,C007,Grace Liu,North,Desk Lamp,Home,9,19.99,179.91,0.00,True,Sara Kim,True
+1018,2024-05-20,C008,Henry Diaz,South,Notebook,Stationery,20,3.49,69.80,0.00,True,James Lee,False
+1019,2024-06-01,C001,Alice Monroe,East,Headphones,Electronics,3,149.99,449.97,0.10,True,Tom Reed,False
+1020,2024-06-07,C009,Irene Cho,West,Gadget B,Electronics,6,79.99,479.94,0.05,True,Sara Kim,False
+1021,2024-06-15,C010,James Wu,North,Widget A,Electronics,8,29.99,239.92,0.00,True,James Lee,False
+1022,2024-06-22,C002,Bob Tran,South,Desk Lamp,Home,,19.99,,0.00,False,Tom Reed,False
+1023,2024-07-04,C003,Carol Smith,East,Notebook,Stationery,40,3.49,139.60,0.05,True,Sara Kim,False
+1024,2024-07-11,C004,David Park,West,Headphones,Electronics,1,149.99,149.99,0.15,True,James Lee,True
+1025,2024-07-19,C005,Eva Nguyen,North,Gadget B,Electronics,3,79.99,239.97,0.00,True,Tom Reed,False
+1026,2024-08-02,C006,Frank Olsen,South,Widget A,Electronics,15,29.99,449.85,0.10,True,Sara Kim,False
+1027,2024-08-08,C007,Grace Liu,East,Desk Lamp,Home,6,19.99,119.94,0.00,True,James Lee,False
+1028,2024-08-15,C008,Henry Diaz,West,Notebook,Stationery,25,3.49,87.25,0.05,True,Tom Reed,False
+1029,2024-08-21,C009,Irene Cho,North,Headphones,Electronics,,149.99,,0.10,True,Sara Kim,False
+1030,2024-09-03,C010,James Wu,South,Gadget B,Electronics,4,79.99,319.96,0.00,True,James Lee,False
+1031,2024-09-10,C001,Alice Monroe,East,Widget A,Electronics,11,29.99,329.89,0.05,True,Tom Reed,False
+1032,2024-09-18,C002,Bob Tran,West,Desk Lamp,Home,5,19.99,99.95,0.00,True,Sara Kim,False
+1033,2024-10-01,C003,Carol Smith,North,Notebook,Stationery,60,3.49,209.40,0.00,True,James Lee,False
+1034,2024-10-09,C004,David Park,South,Headphones,Electronics,2,149.99,299.98,0.20,False,Tom Reed,False
+1035,2024-10-15,C005,Eva Nguyen,East,Gadget B,Electronics,8,79.99,639.92,0.05,True,Sara Kim,True
+1036,2024-10-22,C006,Frank Olsen,West,Widget A,Electronics,7,29.99,209.93,0.00,True,James Lee,False
+1037,2024-11-01,C007,Grace Liu,North,Desk Lamp,Home,,19.99,,0.10,True,Tom Reed,False
+1038,2024-11-07,C008,Henry Diaz,South,Notebook,Stationery,15,3.49,52.35,0.00,True,Sara Kim,False
+1039,2024-11-14,C009,Irene Cho,East,Widget A,Electronics,9,29.99,269.91,0.05,True,James Lee,False
+1040,2024-11-20,C010,James Wu,West,Headphones,Electronics,3,149.99,449.97,0.15,True,Tom Reed,False
+1041,2024-12-01,C001,Alice Monroe,North,Gadget B,Electronics,5,79.99,399.95,0.00,True,Sara Kim,False
+1042,2024-12-07,C002,Bob Tran,South,Desk Lamp,Home,7,19.99,139.93,0.05,True,James Lee,False
+1043,2024-12-12,C003,Carol Smith,East,Notebook,Stationery,45,3.49,157.05,0.10,True,Tom Reed,False
+1044,2024-12-18,C004,David Park,West,Widget A,Electronics,13,29.99,389.87,0.00,True,Sara Kim,False
+1045,2024-12-24,C005,Eva Nguyen,North,Headphones,Electronics,2,149.99,299.98,0.20,True,James Lee,True
+1046,2024-12-28,C006,Frank Olsen,South,Gadget B,Electronics,,79.99,,0.05,False,Tom Reed,False
+1047,2024-12-30,C007,Grace Liu,East,Desk Lamp,Home,4,19.99,79.96,0.00,True,Sara Kim,False
+1048,2024-12-31,C008,Henry Diaz,West,Widget A,Electronics,6,29.99,179.94,0.10,True,James Lee,False
+1049,2024-12-31,C009,Irene Cho,North,Notebook,Stationery,35,3.49,122.15,0.00,True,Tom Reed,False
+1050,2024-12-31,C010,James Wu,South,Headphones,Electronics,1,149.99,149.99,0.25,True,Sara Kim,False
